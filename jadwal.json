@@ -1,0 +1,38 @@
+[
+  {
+    "hari": "Selasa",
+    "jam_mulai": "09:15",
+    "jam_selesai": "12:00",
+    "mata_kuliah": "ptik"
+  },
+  {
+    "hari": "Kamis",
+    "jam_mulai": "12:00",
+    "jam_selesai": "13:00",
+    "mata_kuliah": "thursday1"
+  },
+  {
+    "hari": "Kamis",
+    "jam_mulai": "14:00",
+    "jam_selesai": "17:00",
+    "mata_kuliah": "ptik"
+  },
+  {
+    "hari": "Senin",
+    "jam_mulai": "12:00",
+    "jam_selesai": "13:00",
+    "mata_kuliah": "PTIK"
+  },
+  {
+    "hari": "Selasa",
+    "jam_mulai": "12:00",
+    "jam_selesai": "13:00",
+    "mata_kuliah": "PKN"
+  },
+  {
+    "hari": "Senin",
+    "jam_mulai": "19:00",
+    "jam_selesai": "20:00",
+    "mata_kuliah": "ptik"
+  }
+]
